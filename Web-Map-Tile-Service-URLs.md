@@ -3,7 +3,7 @@
 These WMTS URLS can be used via the Earthsim Annotators or with Geoviews WMTS directly.  
    
 World Imagery:  
-https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{Z}/{X}/{Y}  
+https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{Z}/{Y}/{X}   
   
 Stamen maps:  
 http://tile.stamen.com/toner/{Z}/{X}/{Y}.png  
