@@ -22,3 +22,17 @@ https://server.arcgisonline.com/ArcGIS/rest/services/USA_Topo_Maps/MapServer/til
 World_Terrain_Base:  
 https://server.arcgisonline.com/ArcGIS/rest/services/World_Terrain_Base/MapServer/tile/{Z}/{Y}/{X}  
   
+As of geoviews 1.5, the first four items in this list are available a bit more conveniently:
+
+```
+import geoviews.tile_sources as gvts
+gvts.ESRI + gvts.StamenToner + gvts.StamenTerrain + gvts.StamenWatercolor
+```
+
+The rest will be available in the subsequent geoviews release (already in master), as:
+
+```
+gvts.EsriNatGeo + gvts.EsriUSATopo + gvts.EsriTerrain
+```
+
+See https://github.com/ioam/geoviews/blob/master/geoviews/tile_sources.py for the full list of servers provided.
