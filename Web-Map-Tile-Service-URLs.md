@@ -5,9 +5,9 @@ These WMTS URLS can be used via the Earthsim Annotators or with Geoviews WMTS di
 World Imagery:  
 https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{Z}/{Y}/{X}   
   
-Stamen maps:  
-http://tile.stamen.com/toner/{Z}/{X}/{Y}.png  
-http://tile.stamen.com/terrain/{Z}/{X}/{Y}.jpg  
+Stamen maps (maps.stamen.com):  
+http://tile.stamen.com/toner/{Z}/{X}/{Y}.png  # available in 6 flavors (no labels, lines, labels only, etc)  
+http://tile.stamen.com/terrain/{Z}/{X}/{Y}.jpg # available in 4 flavors (no labels, lines, labels only, etc)
 http://tile.stamen.com/watercolor/{Z}/{X}/{Y}.jpg  
   
 Wikimedia maps:  
